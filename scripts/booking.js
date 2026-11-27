@@ -18,12 +18,8 @@ function requiresSquareFootage() {
     .toString()
     .toLowerCase();
 
-  // Keep this tolerant of historical ID typos in package data.
-  return (
-    packageId === "listing" ||
-    packageId === "lisiting" ||
-    packageName.includes("listing package")
-  );
+
+    return packageId === "listing" || packageName.includes("listing package");
 }
 
 // Initialize booking flow

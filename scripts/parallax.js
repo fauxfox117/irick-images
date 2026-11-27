@@ -4,15 +4,24 @@ let ukiyo = null;
 
 // initialize parallax effect
 function initUkiyo() {
-  if (window.innerWidth >= 1000) {
-    ukiyo = new Ukiyo('[data-parallax="true"] img', {
-      scale: 1.5,
-      speed: 0.65,
-      willChange: true,
-      wrapperClass: "ukiyo-wrapper",
-      externalRAF: false,
-    });
+  const targets = document.querySelectorAll('[data-parallax="true"] img');
+  if (!targets.length) {
+    return;
   }
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    return;
+  }
+
+  const isCompactViewport = window.matchMedia("(max-width: 999px)").matches;
+
+  ukiyo = new Ukiyo('[data-parallax="true"] img', {
+    scale: isCompactViewport ? 1.15 : 1.5,
+    speed: isCompactViewport ? 0.35 : 0.65,
+    willChange: true,
+    wrapperClass: "ukiyo-wrapper",
+    externalRAF: false,
+  });
 }
 
 function handleResize() {

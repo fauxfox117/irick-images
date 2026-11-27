@@ -12,15 +12,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/harrnish/irick-images.git"
+    "url": "git+https://github.com/fauxfox117/irick-images.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Steven Bolin",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/harrnish/irick-images/issues"
+    "url": "https://github.com/fauxfox117/irick-images/issues"
   },
-  "homepage": "https://github.com/harrnish/irick-images#readme",
+  "homepage": "https://github.com/fauxfox117/irick-images#readme",
   "description": "",
   "dependencies": {
     "@supabase/supabase-js": "^2.93.3",
