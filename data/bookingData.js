@@ -15,7 +15,7 @@ export const packages = [
     id: "Land",
     name: "Land Photography Session",
     description: "1 hour session with 30 edited photos",
-    price: 180,
+    price: 250,
     includes: [
       "5-10 drone photos covering the entire piece of land",
       "Multiple angles and altitudes",
